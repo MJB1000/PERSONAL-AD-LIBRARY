@@ -1,0 +1,398 @@
+{
+ "since": "2026-12-03",
+ "requested_by": "owner",
+ "description": "Separate new-brands Apify call (Forbes 30u30 + Trendtrack BFCM list). Main run excludes these slugs. Updated 2026-12-03 after the first capture: count_total 1700 (the first run hit count 1305 and starved the last 4 keyword sources), max_charge 1.30; routine runs keep top_per_brand 3. 2026-12-10: removed dr-diamond and loaded-tea-shop; added mars-men. 2026-12-16: removed cider (CIDER) and callie (Callie Gifts); never re-add.",
+ "limit_per_source": 30,
+ "count_per_source": 45,
+ "max_charge_usd": 1.3,
+ "top_per_brand": 3,
+ "period": "last7d",
+ "sort_by": "most_recent",
+ "window_days": 7,
+ "skipped_brands": [
+  "oraimo",
+  "fotostudi",
+  "nuclever",
+  "hm",
+  "unknown-16"
+ ],
+ "brands": [
+  {
+   "slug": "weem",
+   "name": "WEEM",
+   "mode": "keyword",
+   "domains": [
+    "weemco.com"
+   ],
+   "page_id": "107559564867843",
+   "country": "ALL",
+   "website": "https://weemco.com/",
+   "meta_page_url": "https://www.facebook.com/theweemusa/",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=weemco.com&search_type=keyword_unordered&media_type=all",
+   "query": "weemco.com",
+   "note": "page URL theweemusa errored; weemco.com keyword gave no ads started in the last 7 days on 2026-12-03"
+  },
+  {
+   "slug": "drizzy",
+   "name": "Drizzy",
+   "mode": "keyword",
+   "domains": [
+    "getdrizzy.co"
+   ],
+   "page_id": "994505917081830",
+   "country": "US",
+   "website": "https://getdrizzy.co/",
+   "meta_page_url": "https://www.facebook.com/994505917081830",
+   "query": "getdrizzy.co",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=getdrizzy.co&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "tymo",
+   "name": "TYMO",
+   "mode": "keyword",
+   "domains": [
+    "tymobeauty.com"
+   ],
+   "page_id": "311207022872757",
+   "country": "ALL",
+   "website": "https://tymobeauty.com/",
+   "meta_page_url": "https://www.facebook.com/100063889447199",
+   "query": "tymobeauty.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=tymobeauty.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "gymshark",
+   "name": "Gymshark",
+   "mode": "keyword",
+   "domains": [
+    "gymshark.com"
+   ],
+   "page_id": "129669023798560",
+   "country": "ALL",
+   "website": "https://www.gymshark.com/",
+   "meta_page_url": "https://www.facebook.com/129669023798560",
+   "query": "gymshark.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=gymshark.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "comfrt",
+   "name": "Comfrt",
+   "mode": "keyword",
+   "domains": [
+    "comfrt.com"
+   ],
+   "page_id": "107095788650808",
+   "country": "US",
+   "website": "https://comfrt.com/",
+   "meta_page_url": "https://www.facebook.com/107095788650808",
+   "query": "comfrt.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=comfrt.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "jw-pei",
+   "name": "JW PEI",
+   "mode": "keyword",
+   "domains": [
+    "jwpei.com"
+   ],
+   "page_id": "348262329308335",
+   "country": "ALL",
+   "website": "https://jwpei.com/",
+   "meta_page_url": "https://www.facebook.com/jwpeiofficial/",
+   "query": "jwpei.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=jwpei.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "vevor",
+   "name": "VEVOR",
+   "mode": "keyword",
+   "domains": [
+    "vevor.com",
+    "vevor.com.au"
+   ],
+   "page_id": "273170413401657",
+   "country": "ALL",
+   "website": "https://www.vevor.com/",
+   "meta_page_url": "https://www.facebook.com/vevor.official/",
+   "query": "vevor.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=vevor.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "alcanside",
+   "name": "Alcanside",
+   "mode": "keyword",
+   "domains": [
+    "alcanside.com"
+   ],
+   "page_id": "104143194865780",
+   "country": "NL",
+   "website": "https://www.alcanside.com/",
+   "meta_page_url": "https://www.facebook.com/AlcansideWebshop/",
+   "query": "alcanside.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=alcanside.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "casa-spirits",
+   "name": "Casa Spirits",
+   "mode": "keyword",
+   "domains": [
+    "sip.casa",
+    "casaspirits.com.au"
+   ],
+   "page_id": null,
+   "country": "AU",
+   "website": "https://sip.casa/",
+   "meta_page_url": "https://www.facebook.com/p/casa-spirits-cocktails-61554029277424",
+   "query": "sip.casa",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=sip.casa&search_type=keyword_unordered&media_type=all",
+   "extra_urls": [
+    "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=casaspirits.com.au&search_type=keyword_unordered&media_type=all"
+   ],
+   "note": "sip.casa and casaspirits.com.au keyword searches returned no Casa Spirits ads on 2026-12-03"
+  },
+  {
+   "slug": "noverly",
+   "name": "noverly",
+   "mode": "keyword",
+   "domains": [
+    "noverly.shop",
+    "noverly.com"
+   ],
+   "page_id": null,
+   "country": "US",
+   "website": "https://noverly.shop/",
+   "meta_page_url": null,
+   "query": "noverly.shop",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=noverly.shop&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "rivanta",
+   "name": "Rivanta",
+   "mode": "keyword",
+   "domains": [
+    "tryrivanta.com"
+   ],
+   "page_id": null,
+   "country": "US",
+   "website": "https://tryrivanta.com/",
+   "meta_page_url": null,
+   "query": "tryrivanta.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=tryrivanta.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "lymphoria",
+   "name": "LYMPHORIA",
+   "mode": "keyword",
+   "domains": [
+    "lymphoria.co",
+    "lymphoria.com"
+   ],
+   "page_id": null,
+   "country": "US",
+   "website": "https://lymphoria.co/",
+   "meta_page_url": null,
+   "query": "lymphoria.co",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=lymphoria.co&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "bryn",
+   "name": "BRYN",
+   "mode": "keyword",
+   "domains": [
+    "bryngrill.com",
+    "getbryn.com"
+   ],
+   "page_id": null,
+   "country": "US",
+   "website": "https://bryngrill.com/",
+   "meta_page_url": null,
+   "query": "bryngrill.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=bryngrill.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "megelin",
+   "name": "MEGELIN",
+   "mode": "keyword",
+   "domains": [
+    "megelin.com"
+   ],
+   "page_id": null,
+   "country": "ALL",
+   "website": "https://megelin.com/",
+   "meta_page_url": "https://www.facebook.com/megelinofficial/",
+   "query": "megelin.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=megelin.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "zeelool",
+   "name": "ZEELOOL",
+   "mode": "keyword",
+   "domains": [
+    "zeelool.com"
+   ],
+   "page_id": null,
+   "country": "ALL",
+   "website": "https://www.zeelool.com/",
+   "meta_page_url": "https://www.facebook.com/zeelooloptical",
+   "query": "zeelool.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=zeelool.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "metabolae",
+   "name": "Metabolae",
+   "mode": "keyword",
+   "domains": [
+    "metabolae.com"
+   ],
+   "page_id": null,
+   "country": "AU",
+   "website": "https://metabolae.com/",
+   "meta_page_url": "https://www.facebook.com/metabolae/",
+   "query": "metabolae.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=metabolae.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "modlily",
+   "name": "Modlily",
+   "mode": "keyword",
+   "domains": [
+    "modlily.com"
+   ],
+   "page_id": null,
+   "country": "ALL",
+   "website": "https://www.modlily.com/",
+   "meta_page_url": "https://www.facebook.com/fashionmodlily",
+   "query": "modlily.com",
+   "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=modlily.com&search_type=keyword_unordered&media_type=all"
+  },
+  {
+   "slug": "halara",
+   "name": "Halara",
+   "mode": "page",
+   "domains": [
+    "halara.com"
+   ],
+   "page_id": "109441667618031",
+   "country": "ALL",
+   "website": "https://www.halara.com/",
+   "meta_page_url": "https://www.facebook.com/thehalara/",
+   "url": "https://www.facebook.com/thehalara/"
+  },
+  {
+   "slug": "kitsch",
+   "name": "Kitsch",
+   "mode": "page",
+   "domains": [
+    "mykitsch.com"
+   ],
+   "page_id": "362556690454305",
+   "country": "ALL",
+   "website": "https://www.mykitsch.com/",
+   "meta_page_url": "https://www.facebook.com/mykitsch/",
+   "url": "https://www.facebook.com/mykitsch/"
+  },
+  {
+   "slug": "soufeel",
+   "name": "Soufeel",
+   "mode": "page",
+   "domains": [
+    "soufeel.com"
+   ],
+   "page_id": "1802334993196492",
+   "country": "ALL",
+   "website": "https://www.soufeel.com/",
+   "meta_page_url": "https://www.facebook.com/SoufeelCustomerService/",
+   "url": "https://www.facebook.com/SoufeelCustomerService/"
+  },
+  {
+   "slug": "clutch-glue",
+   "name": "Clutch Glue",
+   "mode": "page",
+   "domains": [
+    "clutchglue.com"
+   ],
+   "page_id": "102000726084702",
+   "country": "AU",
+   "website": "https://clutchglue.com/",
+   "meta_page_url": "https://www.facebook.com/clutchglue/",
+   "url": "https://www.facebook.com/clutchglue/"
+  },
+  {
+   "slug": "fanka",
+   "name": "Fanka",
+   "mode": "page",
+   "domains": [
+    "fanka.com"
+   ],
+   "page_id": "109007168407900",
+   "country": "ALL",
+   "website": "https://fanka.com/",
+   "meta_page_url": "https://www.facebook.com/fankaofficial/",
+   "url": "https://www.facebook.com/fankaofficial/"
+  },
+  {
+   "slug": "cold-culture",
+   "name": "Cold Culture",
+   "mode": "page",
+   "domains": [
+    "coldcultureworldwide.com",
+    "coldculture.com"
+   ],
+   "page_id": "844527575888967",
+   "country": "ALL",
+   "website": "https://coldcultureworldwide.com/",
+   "meta_page_url": "https://www.facebook.com/coldxculture/",
+   "url": "https://www.facebook.com/coldxculture/"
+  },
+  {
+   "slug": "tailored-canvases",
+   "name": "Tailored Canvases",
+   "mode": "page",
+   "domains": [
+    "tailoredcanvases.com"
+   ],
+   "page_id": "102600311496300",
+   "country": "ALL",
+   "website": "https://tailoredcanvases.com/",
+   "meta_page_url": "https://www.facebook.com/tailoredcanvases/",
+   "url": "https://www.facebook.com/tailoredcanvases/"
+  },
+  {
+   "slug": "jovs",
+   "name": "JOVS",
+   "mode": "page",
+   "domains": [
+    "jovs.com"
+   ],
+   "page_id": "110959021458007",
+   "country": "ALL",
+   "website": "https://jovs.com/",
+   "meta_page_url": "https://www.facebook.com/jovsglobal/",
+   "url": "https://www.facebook.com/jovsglobal/"
+  },
+  {
+   "slug": "mars-men",
+   "name": "Mars Men",
+   "mode": "page",
+   "domains": [
+    "mengotomars.com",
+    "marsmen.cc"
+   ],
+   "page_id": "184711951390377",
+   "country": "US",
+   "website": "https://mengotomars.com/",
+   "meta_page_url": "https://www.facebook.com/mengotomars/",
+   "url": "https://www.facebook.com/mengotomars/",
+   "note": "added 2026-12-10 at the owner's request (replaces Dr Diamond and The Loaded Tea Shop). US natural testosterone-support supplement brand (not an AU telehealth brand); runs ads from several Pages, main Page 'Mars Men' = mengotomars"
+  }
+ ],
+ "count_total": 1700,
+ "removed_brands": [
+  "dr-diamond",
+  "loaded-tea-shop",
+  "cider",
+  "callie",
+  "fxd"
+ ],
+ "removed_note": "2026-12-10: The owner asked to remove Dr Diamond and The Loaded Tea Shop; never re-add. 2026-12-16: The owner asked to remove Cider (cider), Callie Gifts (callie) and FXD (fxd); never re-add. cider/callie dropped from brands here; fxd was a main brand, skipped by make_input.py REMOVED_BY_OWNER and capture_config excluded_brand_slugs."
+}

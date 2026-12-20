@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-18T23:27:20.693Z",
+  "method": "Same brand, start dates within 72h, poster dHash complete-linkage ≤ 10 or identical video bytes, video duration within 1s. Copy can differ. Missing poster hashes are not merged unless the video file matches.",
+  "groups": [
+    {
+      "id": "bad-workwear:1207155248199540",
+      "brand_slug": "bad-workwear",
+      "representative_id": "1207155248199540",
+      "members": [
+        {
+          "ad_id": "1207155248199540",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1398596548683969",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "blundstone:1079446708132300",
+      "brand_slug": "blundstone",
+      "representative_id": "1079446708132300",
+      "members": [
+        {
+          "ad_id": "1079446708132300",
+          "width": 1080,
+          "height": 1080,
+          "label": "1:1"
+        },
+        {
+          "ad_id": "2030317624252371",
+          "width": 1080,
+          "height": 1080,
+          "label": "1:1"
+        }
+      ]
+    },
+    {
+      "id": "darche:1090655257069403",
+      "brand_slug": "darche",
+      "representative_id": "1090655257069403",
+      "members": [
+        {
+          "ad_id": "1090655257069403",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1409229194534155",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1472452981429710",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "darche:1418009513368760",
+      "brand_slug": "darche",
+      "representative_id": "1418009513368760",
+      "members": [
+        {
+          "ad_id": "1418009513368760",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1470403585006011",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "jones-road:1084357564361248",
+      "brand_slug": "jones-road",
+      "representative_id": "1084357564361248",
+      "members": [
+        {
+          "ad_id": "1084357564361248",
+          "width": 720,
+          "height": 1280,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "961699609836455",
+          "width": 720,
+          "height": 1280,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "29169586432731829",
+          "width": 720,
+          "height": 1280,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "jones-road:1140546521826466",
+      "brand_slug": "jones-road",
+      "representative_id": "1140546521826466",
+      "members": [
+        {
+          "ad_id": "1140546521826466",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1726192808443140",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "2014946002511351",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1414758124103169",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "koala:1166391175857096",
+      "brand_slug": "koala",
+      "representative_id": "1462572199412582",
+      "members": [
+        {
+          "ad_id": "1462572199412582",
+          "width": 1440,
+          "height": 1800,
+          "label": "4:5"
+        },
+        {
+          "ad_id": "1166391175857096",
+          "width": 1440,
+          "height": 1800,
+          "label": "4:5"
+        }
+      ]
+    },
+    {
+      "id": "mr-simple:1528780065299474",
+      "brand_slug": "mr-simple",
+      "representative_id": "1614924336266492",
+      "members": [
+        {
+          "ad_id": "1614924336266492",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1528780065299474",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "mr-simple:1736197104747463",
+      "brand_slug": "mr-simple",
+      "representative_id": "1736197104747463",
+      "members": [
+        {
+          "ad_id": "1736197104747463",
+          "width": 1080,
+          "height": 1080,
+          "label": "1:1"
+        },
+        {
+          "ad_id": "2066249347410111",
+          "width": 1080,
+          "height": 1080,
+          "label": "1:1"
+        }
+      ]
+    },
+    {
+      "id": "mr-simple:2606358916497780",
+      "brand_slug": "mr-simple",
+      "representative_id": "2606358916497780",
+      "members": [
+        {
+          "ad_id": "2606358916497780",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "3118637971828546",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "quad-lock:1110075564837878",
+      "brand_slug": "quad-lock",
+      "representative_id": "1416941570029514",
+      "members": [
+        {
+          "ad_id": "1416941570029514",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1465571505418368",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "2331965834289618",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1110075564837878",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1134336199564857",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1561896702289807",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "quad-lock:2996727990680835",
+      "brand_slug": "quad-lock",
+      "representative_id": "2996727990680835",
+      "members": [
+        {
+          "ad_id": "2996727990680835",
+          "width": 1152,
+          "height": 2048,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "3288530811347875",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "stedi:1027336753673992",
+      "brand_slug": "stedi",
+      "representative_id": "1027336753673992",
+      "members": [
+        {
+          "ad_id": "1027336753673992",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "998698086564961",
+          "width": 1639,
+          "height": 2048,
+          "label": "4:5"
+        }
+      ]
+    },
+    {
+      "id": "stedi:1069634198978797",
+      "brand_slug": "stedi",
+      "representative_id": "1069634198978797",
+      "members": [
+        {
+          "ad_id": "1069634198978797",
+          "width": 606,
+          "height": 1080,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1650576823249175",
+          "width": 606,
+          "height": 1080,
+          "label": "9:16"
+        }
+      ]
+    },
+    {
+      "id": "tradie:2098135600684460",
+      "brand_slug": "tradie",
+      "representative_id": "2098135600684460",
+      "members": [
+        {
+          "ad_id": "2098135600684460",
+          "width": 1080,
+          "height": 1080,
+          "label": "1:1"
+        },
+        {
+          "ad_id": "2166402114007480",
+          "width": 1080,
+          "height": 1080,
+          "label": "1:1"
+        }
+      ]
+    },
+    {
+      "id": "wipertech:1096258889567717",
+      "brand_slug": "wipertech",
+      "representative_id": "1096258889567717",
+      "members": [
+        {
+          "ad_id": "1096258889567717",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        },
+        {
+          "ad_id": "856821867425683",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        },
+        {
+          "ad_id": "1771868613951235",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        },
+        {
+          "ad_id": "2190443341869719",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        }
+      ]
+    },
+    {
+      "id": "yeti:1084233164195310",
+      "brand_slug": "yeti",
+      "representative_id": "1084233164195310",
+      "members": [
+        {
+          "ad_id": "1084233164195310",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1091596250494844",
+          "width": 600,
+          "height": 600,
+          "label": "1:1"
+        }
+      ]
+    },
+    {
+      "id": "yeti:1106578318873069",
+      "brand_slug": "yeti",
+      "representative_id": "3051325731870002",
+      "members": [
+        {
+          "ad_id": "3051325731870002",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        },
+        {
+          "ad_id": "1106578318873069",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        }
+      ]
+    },
+    {
+      "id": "yeti:1131692256134619",
+      "brand_slug": "yeti",
+      "representative_id": "1131692256134619",
+      "members": [
+        {
+          "ad_id": "1131692256134619",
+          "width": 1080,
+          "height": 1350,
+          "label": "4:5"
+        },
+        {
+          "ad_id": "1476750641089472",
+          "width": 2048,
+          "height": 2048,
+          "label": "1:1"
+        }
+      ]
+    },
+    {
+      "id": "yeti:1170050585888142",
+      "brand_slug": "yeti",
+      "representative_id": "1170050585888142",
+      "members": [
+        {
+          "ad_id": "1170050585888142",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1421620649756946",
+          "width": 1440,
+          "height": 1800,
+          "label": "4:5"
+        }
+      ]
+    },
+    {
+      "id": "yeti:1441497544522353",
+      "brand_slug": "yeti",
+      "representative_id": "1441497544522353",
+      "members": [
+        {
+          "ad_id": "1441497544522353",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "1632215968628152",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        },
+        {
+          "ad_id": "2055268135177273",
+          "width": 1080,
+          "height": 1920,
+          "label": "9:16"
+        }
+      ]
+    }
+  ]
+}

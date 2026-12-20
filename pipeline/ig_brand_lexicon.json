@@ -1,0 +1,548 @@
+{
+ "built_at": "2026-12-16T04:03:49Z",
+ "brands": [
+  {
+   "slug": "quad-lock",
+   "name": "Quad Lock",
+   "names": [
+    "QUAD LOCK",
+    "Quad Lock"
+   ],
+   "handles": [],
+   "domains": [
+    "quadlockcase.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "hexclad",
+   "name": "HexClad",
+   "names": [
+    "HexClad"
+   ],
+   "handles": [],
+   "domains": [
+    "hexclad.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "mr-simple",
+   "name": "Mr Simple",
+   "names": [
+    "Mr Simple"
+   ],
+   "handles": [],
+   "domains": [
+    "mrsimple.com.au"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "jones-road",
+   "name": "Jones Road",
+   "names": [
+    "Jones Road",
+    "Jones Road Beauty"
+   ],
+   "handles": [],
+   "domains": [
+    "jonesroadbeauty.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "ridge-wallet",
+   "name": "Ridge Wallet",
+   "names": [
+    "Ridge Wallet",
+    "The Ridge"
+   ],
+   "handles": [],
+   "domains": [
+    "ridge.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "wipertech",
+   "name": "Wipertech",
+   "names": [
+    "Wipertech"
+   ],
+   "handles": [],
+   "domains": [
+    "wipertech.com.au"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "trademutt",
+   "name": "TradeMutt",
+   "names": [
+    "TradeMutt"
+   ],
+   "handles": [],
+   "domains": [
+    "trademutt.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "blundstone",
+   "name": "Blundstone",
+   "names": [
+    "Blundstone"
+   ],
+   "handles": [],
+   "domains": [
+    "blundstone.com.au"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "dc-coffee",
+   "name": "DC Coffee",
+   "names": [
+    "DC Coffee",
+    "DC Specialty Coffee Roasters"
+   ],
+   "handles": [],
+   "domains": [
+    "dccoffee.com.au"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "nakie",
+   "name": "Nakie",
+   "names": [
+    "Nakie"
+   ],
+   "handles": [],
+   "domains": [
+    "nakie.co"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "our-place",
+   "name": "Our Place",
+   "names": [
+    "Our Place"
+   ],
+   "handles": [],
+   "domains": [
+    "fromourplace.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "stedi",
+   "name": "STEDI",
+   "names": [
+    "STEDI"
+   ],
+   "handles": [],
+   "domains": [
+    "stedi.com.au"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "tradie",
+   "name": "Tradie",
+   "names": [
+    "Tradie",
+    "Tradie Brand"
+   ],
+   "handles": [],
+   "domains": [
+    "tradie.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "bad-workwear",
+   "name": "BAD Workwear",
+   "names": [
+    "BAD Workwear"
+   ],
+   "handles": [],
+   "domains": [
+    "badworkwear.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "darche",
+   "name": "Darche",
+   "names": [
+    "Darche",
+    "Darche Outdoor Gear"
+   ],
+   "handles": [],
+   "domains": [
+    "darche.com.au"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "yeti",
+   "name": "YETI",
+   "names": [
+    "YETI"
+   ],
+   "handles": [],
+   "domains": [
+    "au.yeti.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "carmats",
+   "name": "CarMats.co.uk",
+   "names": [
+    "CarMats.co.uk"
+   ],
+   "handles": [],
+   "domains": [
+    "carmats.co.uk"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "umbremo",
+   "name": "Umbremo",
+   "names": [
+    "Umbremo"
+   ],
+   "handles": [],
+   "domains": [
+    "umbremo.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "koala",
+   "name": "Koala",
+   "names": [
+    "Koala"
+   ],
+   "handles": [],
+   "domains": [
+    "au.koala.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "eva",
+   "name": "Eva",
+   "names": [
+    "Eva"
+   ],
+   "handles": [],
+   "domains": [
+    "eva.com.au"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "kincrome",
+   "name": "Kincrome",
+   "names": [
+    "KINCROME",
+    "Kincrome"
+   ],
+   "handles": [],
+   "domains": [
+    "kincrome.com.au"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "loop-earplugs",
+   "name": "Loop Earplugs",
+   "names": [
+    "Loop",
+    "Loop Earplugs"
+   ],
+   "handles": [],
+   "domains": [
+    "loopearplugs.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "loewe",
+   "name": "LOEWE",
+   "names": [
+    "LOEWE"
+   ],
+   "handles": [],
+   "domains": [
+    "loewe.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "halara",
+   "name": "Halara",
+   "names": [
+    "Halara"
+   ],
+   "handles": [],
+   "domains": [
+    "halara.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "kitsch",
+   "name": "Kitsch",
+   "names": [
+    "Kitsch"
+   ],
+   "handles": [],
+   "domains": [
+    "mykitsch.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "soufeel",
+   "name": "Soufeel",
+   "names": [
+    "Soufeel"
+   ],
+   "handles": [],
+   "domains": [
+    "soufeel.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "clutch-glue",
+   "name": "Clutch Glue",
+   "names": [
+    "Clutch Glue"
+   ],
+   "handles": [],
+   "domains": [
+    "clutchglue.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "fanka",
+   "name": "Fanka",
+   "names": [
+    "Fanka"
+   ],
+   "handles": [],
+   "domains": [
+    "fanka.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "cold-culture",
+   "name": "Cold Culture",
+   "names": [
+    "COLD CULTURE",
+    "Cold Culture"
+   ],
+   "handles": [],
+   "domains": [
+    "coldcultureworldwide.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "tailored-canvases",
+   "name": "Tailored Canvases",
+   "names": [
+    "Tailored Canvases"
+   ],
+   "handles": [],
+   "domains": [
+    "tailoredcanvases.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "jovs",
+   "name": "JOVS",
+   "names": [
+    "JOVS"
+   ],
+   "handles": [],
+   "domains": [
+    "jovs.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "drizzy",
+   "name": "Drizzy",
+   "names": [
+    "Drizzy"
+   ],
+   "handles": [],
+   "domains": [
+    "getdrizzy.co"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "comfrt",
+   "name": "Comfrt",
+   "names": [
+    "Comfrt"
+   ],
+   "handles": [],
+   "domains": [
+    "comfrt.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "jw-pei",
+   "name": "JW PEI",
+   "names": [
+    "JW PEI"
+   ],
+   "handles": [],
+   "domains": [
+    "jwpei.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "noverly",
+   "name": "Noverly",
+   "names": [
+    "Noverly"
+   ],
+   "handles": [],
+   "domains": [
+    "noverly.shop"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "rivanta",
+   "name": "Rivanta",
+   "names": [
+    "Rivanta"
+   ],
+   "handles": [],
+   "domains": [
+    "tryrivanta.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "lymphoria",
+   "name": "LYMPHORIA",
+   "names": [
+    "Built to Thrive",
+    "LYMPHORIA"
+   ],
+   "handles": [],
+   "domains": [
+    "lymphoria.co"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "bryn",
+   "name": "BRYN",
+   "names": [
+    "BRYN"
+   ],
+   "handles": [],
+   "domains": [
+    "bryngrill.com"
+   ],
+   "strict": true
+  },
+  {
+   "slug": "megelin",
+   "name": "MEGELIN",
+   "names": [
+    "MEGELIN",
+    "Megelin"
+   ],
+   "handles": [],
+   "domains": [
+    "megelin.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "zeelool",
+   "name": "ZEELOOL",
+   "names": [
+    "ZEELOOL",
+    "Zeelool"
+   ],
+   "handles": [],
+   "domains": [
+    "zeelool.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "metabolae",
+   "name": "Metabolae",
+   "names": [
+    "Metabolae"
+   ],
+   "handles": [],
+   "domains": [
+    "metabolae.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "modlily",
+   "name": "Modlily",
+   "names": [
+    "Modlily"
+   ],
+   "handles": [],
+   "domains": [
+    "modlily.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "mars-men",
+   "name": "Mars Men",
+   "names": [
+    "Mars Men"
+   ],
+   "handles": [],
+   "domains": [
+    "mengotomars.com"
+   ],
+   "strict": false
+  },
+  {
+   "slug": "mars-men",
+   "name": "Mars Men",
+   "names": [
+    "Mars Men"
+   ],
+   "handles": [
+    "marsmen",
+    "mengotomars"
+   ],
+   "domains": [
+    "mengotomars.com"
+   ],
+   "strict": false
+  }
+ ]
+}

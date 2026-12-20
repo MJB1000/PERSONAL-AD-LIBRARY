@@ -1,0 +1,23 @@
+# Python dependencies for the Personal Ad Library pipeline.
+# Python 3.10+ recommended. System tools: ffmpeg + ffprobe on PATH, curl on PATH.
+#
+#   python3 -m venv pipeline/.venv
+#   pipeline/.venv/bin/pip install -r pipeline/requirements.txt
+
+# Language detection (langfilter.py, English-only filter)
+lingua-language-detector==2.2.0
+
+# Poster dHash duplicate detection (select_window.py and legacy selectors)
+pillow==13.0.0
+
+# Local speech-to-text (transcribe_new.py)
+faster-whisper==1.2.1
+numpy==2.2.6
+
+# Local OCR + face check for Instagram saves (ig_extract.py)
+rapidocr==3.10.1
+onnxruntime==1.32.0
+opencv-python-headless==4.11.0.86
+
+# S3-compatible bucket access: Cloudflare R2 or any S3 API (r2_store.py)
+boto3>=1.35,<2

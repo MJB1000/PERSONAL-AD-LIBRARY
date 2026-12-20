@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "note": "Instagram saves processed on the box by process_ig_queue.py. Keyed by queue id (usually the shortcode). Written only by the box.",
+  "updated_at": "2026-12-10T05:00:55Z",
+  "items": {
+    "DgiLWHmOkDa": {
+      "id": "DgiLWHmOkDa",
+      "shortcode": "DgiLWHmOkDa",
+      "url": "https://www.instagram.com/reel/DgiLWHmOkDa/",
+      "source": "share",
+      "collection": null,
+      "shared_at": "2026-12-10T05:00:00Z",
+      "processed_at": "2026-12-10T05:01:38Z",
+      "status": "ready",
+      "type": "video",
+      "product_type": "clips",
+      "owner_username": "mangiabeneboys",
+      "owner_full_name": "Alessandro & Michael | Mangiabene Boys",
+      "caption": "From the first cocktail to the last bite, there was plenty to take in. An evening with @hexclad in Montreal, featuring @menu_extra and a sweet finish with @chefdannysmiles \n\n#hexcladpartner #montreal ",
+      "posted_at": "2026-12-04T16:56:09.000Z",
+      "hashtags": ["hexcladpartner", "montreal", "mtlfoodies", "mtlmoments", "montrealfood"],
+      "paid_partnership": true,
+      "likes": null,
+      "comments": 90,
+      "views": 21588,
+      "video_duration": 58.814693,
+      "music": "Original audio",
+      "poster": "ig/DgiLWHmOkDa/poster.jpg",
+      "slides": [
+        {
+          "type": "video",
+          "src": "ig/DgiLWHmOkDa/video-1.mp4",
+          "poster": "ig/DgiLWHmOkDa/poster.jpg"
+        }
+      ],
+      "media_bytes": 9468866,
+      "notes": null,
+      "transcript": "This is how we found ourselves at one of the most incredible dinner parties in Montreal. We spent the evening with Hexclad at full gallery where the space was transformed into the ultimate dining experience. We started with festive cocktails and watched the menu extra team cooking up a storm in the ",
+      "transcript_empty": false,
+      "tags": {
+        "hook": "demo",
+        "angles": ["aesthetics"],
+        "offer": ["none"],
+        "format": "video",
+        "production": "produced",
+        "source": "rules"
+      },
+      "brand": {
+        "name": "HexClad",
+        "handle": "hexclad",
+        "confidence": "high",
+        "score": 15.5,
+        "catalog_brand": "hexclad",
+        "evidence": [
+          "co-author @hexclad",
+          "@hexclad in caption (credit/partner wording)",
+          "name said/written in the caption",
+          "name said/written in the voice track",
+          "post is labelled a paid partnership",
+          "name said/written in on-screen text"
+        ]
+      },
+      "brand_candidates": [
+        {
+          "name": "Danny Smiles",
+          "handle": "chefdannysmiles",
+          "catalog_brand": null,
+          "score": 5.5,
+          "evidence": [
+            "@chefdannysmiles in caption (credit/partner wording)",
+            "post is labelled a paid partnership",
+            "tagged @chefdannysmiles"
+          ]
+        },
+        {
+          "name": "Menu Extra",
+          "handle": "menu_extra",
+          "catalog_brand": null,
+          "score": 4.5,
+          "evidence": [
+            "post is labelled a paid partnership",
+            "@menu_extra in caption",
+            "tagged @menu_extra"
+          ]
+        }
+      ],
+      "products": [
+        { "name": "decadent chocolate", "kind": "item", "sources": ["transcript"], "count": 1 },
+        { "name": "Hexclad cookware", "kind": "item", "sources": ["transcript"], "count": 1 }
+      ],
+      "on_screen_text": ["We spent the evening", "with HexClad", "Then", "SSANDRO", "definitely a highlight"],
+      "ocr": { "engine": "rapidocr", "frames": 6, "frames_with_text": 6 },
+      "cta": [],
+      "links": [],
+      "discount_codes": [],
+      "offer_text": [],
+      "account_type": "creator",
+      "account_evidence": [
+        "paid partnership label",
+        "ad disclosure hashtag #hexcladpartner",
+        "co-authored with @hexclad"
+      ],
+      "ad_disclosure": ["#hexcladpartner"],
+      "creative": {
+        "format": ["voiceover / b-roll", "text-led / captions"],
+        "format_basis": ["on-screen text in 6/6 frames"],
+        "hook_text": "This is how we found ourselves at one of the most incredible dinner parties in Montreal.",
+        "hook_source": "voice track",
+        "has_speech": true,
+        "faces": "1/6"
+      },
+      "mentions": ["chefdannysmiles", "hexclad", "menu_extra"],
+      "tagged_users": [
+        { "username": "chefdannysmiles", "full_name": "Danny Smiles", "verified": true },
+        { "username": "frankyyblaize", "full_name": "Francis Blais", "verified": true }
+      ],
+      "coauthors": [{ "username": "hexclad", "full_name": "HexClad", "verified": true }],
+      "location": "Montreal, Quebec",
+      "extract": { "version": 1, "at": "2026-12-10T13:30:37Z", "inputs": "caption+transcript+frames", "seconds": 3.7 },
+      "attempts": 1
+    },
+    "DgqPiAtkqjz": {
+      "id": "DgqPiAtkqjz",
+      "shortcode": "DgqPiAtkqjz",
+      "url": "https://www.instagram.com/p/DgqPiAtkqjz/",
+      "source": "import",
+      "collection": "Ad Inspo",
+      "shared_at": null,
+      "processed_at": "2026-12-10T05:01:41Z",
+      "status": "ready",
+      "type": "carousel",
+      "product_type": "carousel_container",
+      "owner_username": "hexclad",
+      "owner_full_name": "HexClad",
+      "caption": "A little more merry, a little more magic and a whole lot of HexClad under the tree. Shop our Holiday Sale now. 🎄",
+      "posted_at": "2026-12-07T20:03:08.000Z",
+      "hashtags": [],
+      "paid_partnership": false,
+      "likes": 52,
+      "comments": 5,
+      "views": null,
+      "video_duration": null,
+      "music": null,
+      "poster": "ig/DgqPiAtkqjz/poster.jpg",
+      "slides": [
+        { "type": "image", "src": "ig/DgqPiAtkqjz/image-1.jpg" },
+        {
+          "type": "video",
+          "src": "ig/DgqPiAtkqjz/video-1.mp4",
+          "poster": "ig/DgqPiAtkqjz/image-2.jpg"
+        },
+        {
+          "type": "video",
+          "src": "ig/DgqPiAtkqjz/video-2.mp4",
+          "poster": "ig/DgqPiAtkqjz/image-3.jpg"
+        },
+        {
+          "type": "video",
+          "src": "ig/DgqPiAtkqjz/video-3.mp4",
+          "poster": "ig/DgqPiAtkqjz/image-4.jpg"
+        }
+      ],
+      "media_bytes": 2522064,
+      "notes": [
+        "video has no audio track in the scrape",
+        "video has no audio track in the scrape",
+        "video has no audio track in the scrape"
+      ],
+      "transcript": "",
+      "transcript_empty": true,
+      "tags": {
+        "hook": "demo",
+        "angles": ["price/value", "gifting"],
+        "offer": ["sale/limited time"],
+        "format": "video",
+        "production": "produced",
+        "source": "rules"
+      },
+      "brand": {
+        "name": "HexClad",
+        "handle": "hexclad",
+        "confidence": "medium",
+        "score": 5.0,
+        "catalog_brand": "hexclad",
+        "evidence": ["posted by the brand account @hexclad", "name said/written in the caption"]
+      },
+      "products": [],
+      "cta": [
+        {
+          "type": "shop now",
+          "source": "caption",
+          "text": "HexClad under the tree. Shop our Holiday Sale now. 🎄"
+        }
+      ],
+      "offer_text": [
+        {
+          "type": "sale/limited time",
+          "source": "caption",
+          "text": "d under the tree. Shop our Holiday Sale now. 🎄"
+        }
+      ],
+      "account_type": "brand",
+      "creative": {
+        "format": ["carousel", "no speech (music only)"],
+        "format_basis": [],
+        "hook_text": "A little more merry, a little more magic and a whole lot of HexClad under the tree.",
+        "hook_source": "caption",
+        "has_speech": false,
+        "faces": "0/7"
+      },
+      "discount_codes": [],
+      "links": [],
+      "attempts": 1
+    },
+    "ZZZZZZnotreal": {
+      "id": "ZZZZZZnotreal",
+      "shortcode": "ZZZZZZnotreal",
+      "url": "https://www.instagram.com/p/ZZZZZZnotreal/",
+      "source": "share",
+      "collection": null,
+      "shared_at": null,
+      "processed_at": "2026-12-10T05:01:47Z",
+      "status": "unavailable",
+      "error": "Apify returned nothing (private, deleted or region-locked post)",
+      "attempts": 1,
+      "caption": "",
+      "transcript": ""
+    }
+  }
+}

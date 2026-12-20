@@ -1,0 +1,9 @@
+{
+  "regions": ["syd1"],
+  "crons": [
+    {
+      "path": "/api/cron/purge-downvoted",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}

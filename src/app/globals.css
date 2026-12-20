@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-ink-900 text-ink-50 antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(124, 106, 245, 0.18), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(76, 63, 184, 0.12), transparent);
+  background-attachment: fixed;
+}
+
+/* Thumb-friendly tap targets */
+@layer utilities {
+  .tap {
+    @apply min-h-11 min-w-11;
+  }
+}
+
+@keyframes removal-countdown {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes watch-slide {
+  from {
+    opacity: 0.01;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.pressable {
+  transition: transform 80ms ease, background-color 80ms ease, filter 80ms ease;
+}
+
+.pressable:active {
+  transform: scale(0.97);
+}
+
+.watch-slide {
+  animation: watch-slide 180ms ease-out;
+}
+
+.skeleton {
+  animation: skeleton-pulse 1.4s ease-in-out infinite;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pressable,
+  .watch-slide,
+  .skeleton {
+    animation: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "actor": "curious_coder/facebook-ads-library-scraper",
+  "price_per_ad_usd": 0.00075,
+  "actor_start_usd": 5e-05,
+  "max_charge_usd_per_run": 2.5,
+  "schedule": "every 3 days; since 2026-11-26: scrape most_recent + last7d, keep ads whose START date is within the last 7 Melbourne days, English only, rank by highest impressions (fallback actor order if a brand lacks comparable impression data), exclude dupes, then add the top 5 per brand (select_window.py --window-days 7 --top 5)",
+  "actor_input_template": {
+    "urls": [],
+    "limitPerSource": 80,
+    "count": 2530,
+    "scrapeAdDetails": false,
+    "scrapePageAds.activeStatus": "active",
+    "scrapePageAds.sortBy": "most_recent",
+    "scrapePageAds.countryCode": "ALL",
+    "scrapePageAds.period": "last7d"
+  },
+  "notes": [
+    "ONE main run with every approved brand's Facebook Page URL except Jones Road (its Page URL returns 0 ads). Batching: the actor start fee is charged once.",
+    "Scrape with sortBy=most_recent and period=last7d (period is by delivery, not start date). Keep only ads whose START date (Australia/Melbourne calendar date) is within the last 7 days (window_start = asof - 7 days; inclusive, same convention as earlier 3-day pulls).",
+    "Then rank by highest impressions using the actor's impressions_with_index (impressions_index / impressions_text ranges). If a brand's ads lack comparable impression data, fall back to the actor's most_recent order and note it in _media_stats.json.",
+    "Exclude dupes: catalog ids, removed-ads.json, downvoted.json, non-English, then one per creative (same brand + normalised headline/body, identical poster or video bytes, or poster dHash Hamming distance <= 6). Then add the top 5 remaining per brand.",
+    "limitPerSource 80 is the target so launch bursts are not truncated. The actor may return up to +30. If a brand's most_recent slice still fills the cap before reaching 7 days back, raise that brand's limit next run only if the run stays within ~$2.50. Brands that hit the cap are listed in _media_stats.json (truncated_before_window).",
+    "Drop the Jones Road Page URL from the main batch. Capture Jones Road with a separate keyword URL (jones_road_input, most_recent + last7d) and filter to page_id 107371600800343 (keyword results also include contaminants).",
+    "Do NOT use Ad Library view_all_page_id URLs: they return 0 ads with both actors (tested 2026-09-27 and 2026-10-22).",
+    "Never enable scrapeAdDetails (extra $/ad) or e-commerce enrichment.",
+    "2026-10-22: The owner removed Kincrome and Muscle Nation from the viewer (R2 media deleted). Never capture them; make_input.py also skips any slug in excluded_brand_slugs. (Kincrome was later re-added by the owner; Muscle Nation stays out.)",
+    "2026-10-29: English-only. Non-English ads are dropped in select_window.py before download/upload (see english_only). Removed non-English catalog ads are also in R2 _viewer/removed-ads.json so they are skipped as blocked.",
+    "2026-11-01: The owner removed Salt Lab and Memobottle from the viewer (catalog ids added to R2 _viewer/removed-ads.json; R2 media deleted). Never capture them; make_input.py skips any slug in excluded_brand_slugs.",
+    "2026-11-10: The owner reset the viewer: kept only Liked ads, deleted the rest (R2 media + catalog), refilled each brand with its top 10 longest-running ads (select_longest.py). That longest-running routine is superseded by window_top_impressions (2026-11-26).",
+    "2026-11-25 diagnosis: scraping with impressions_desc + limit 40, then filtering by start date, hid new ads from high-volume brands (Our Place, Koala, Tradie and others never appeared in 3-day pulls). the owner approved the fix on 2026-11-26: 'make it 7 days / highest impressions then / exclude dupes / then add those'.",
+    "2026-11-26: CURRENT rule (window_top_impressions). Official script is pipeline/select_window.py. Future every-3-day routine runs use this."
+  ],
+  "jones_road_input": {
+    "urls": [
+      {
+        "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Jones%20Road%20Beauty&search_type=keyword_unordered&media_type=all"
+      }
+    ],
+    "limitPerSource": 80,
+    "count": 110,
+    "scrapeAdDetails": false,
+    "scrapePageAds.activeStatus": "active",
+    "scrapePageAds.sortBy": "most_recent",
+    "scrapePageAds.period": "last7d",
+    "scrapePageAds.countryCode": "ALL"
+  },
+  "fallback_actor": {
+    "actor": "apify/facebook-ads-scraper",
+    "price_per_ad_usd": 0.005,
+    "input": {
+      "startUrls": [],
+      "resultsLimit": 40,
+      "sorting": "relevancy_monthly_grouped",
+      "onlyAdsNewerThan": "<YYYY-MM-DD window start>",
+      "enrichWithEcommerceData": false
+    },
+    "note": "Official Apify actor; ~6.7x the price per ad. Use only if curious_coder fails. Output is camelCase (adArchiveID/startDate/snapshot.videoHdUrl) - use the 2026-10-20 build.py, not process_capture.py."
+  },
+  "excluded_brand_slugs": [
+    "muscle-nation",
+    "salt-lab",
+    "memobottle",
+    "cider",
+    "callie",
+    "fxd"
+  ],
+  "english_only": {
+    "enabled": true,
+    "since": "2026-10-29",
+    "requested_by": "owner",
+    "detector": "lingua-language-detector (local, free) via pipeline/langfilter.py; installed in pipeline/.venv (process_capture.py re-execs itself there)",
+    "rule": "drop when main copy (body/headline/description, CTA+caption ignored) is clearly not English: top language != English with confidence >= 0.50, >= 25 letters, English function words < 10% of words. Empty or short/uncertain copy is kept.",
+    "applied_in": "select_window.py eligibility loop (and process_capture.py if that legacy script is used), before any media download or R2 upload; dropped ads listed in _media_stats.json non_english"
+  },
+  "longest_running": {
+    "since": "2026-11-10",
+    "requested_by": "owner",
+    "rule": "Per brand keep the top 10 longest-running creatives. Running days = start_date -> end_date if inactive, else -> today. English only. Skip removed-ads.json/downvoted.json ids. One ad per creative: same brand + same normalised headline/body (DCO {{...}} and very short copy ignored), identical poster or video bytes, or poster dHash <= 6 bits.",
+    "script": "pipeline/select_longest.py (replaces process_capture.py window/cap mode)",
+    "top_n": 10,
+    "limit_per_source": 80,
+    "active_status": "active",
+    "sort_by": "impressions_desc (Meta orders by reach; long-running winners surface first; ~90 active ads/brand returned)",
+    "keep_semantics": "--keep keep-set.json lists catalog ads already in the viewer; they compete in the ranking and hold a slot if they rank, but are never re-added. Default (no --keep) = whole catalog, so routine runs only add ads that break into a brand's top 10.",
+    "max_charge_usd": 2.5,
+    "measured_2026_11_10": "1,361 + 90 ads = ~$1.09 total (two batched runs)",
+    "superseded": "window_days / cap 25 newest-first (2026-11-01) and top-5-per-period (2026-11-09) rules",
+    "superseded_by": "window_top_impressions (2026-11-26)",
+    "current": false
+  },
+  "window_top_impressions": {
+    "since": "2026-11-26",
+    "current": true,
+    "requested_by": "owner",
+    "owner_words": "make it 7 days / highest impressions then / exclude dupes / then add those",
+    "rule": "Every 3-day pull: scrape sortBy=most_recent, period=last7d, limitPerSource 80. Keep ads whose START date is within the last 7 days (Australia/Melbourne). English only. Rank by highest impressions (actor impressions_with_index; fallback to actor most_recent order if a brand lacks comparable data, and note it). Exclude dupes (catalog, removed, downvoted, poster/text/dhash/bytes variant grouping, one per group). Then add the top 5 per brand. Jones Road: keyword run only, most_recent + last7d, filter to page_id 107371600800343.",
+    "script": "pipeline/select_window.py --window-days 7 --top 5",
+    "window_days": 7,
+    "top_n": 5,
+    "limit_per_source": 80,
+    "active_status": "active",
+    "sort_by": "most_recent",
+    "period": "last7d",
+    "timezone": "Australia/Melbourne",
+    "window_convention": "window_start = asof - window_days; keep start_date Melbourne date >= window_start (inclusive). A 26 Nov asof and 7 days means started >= 2026-11-19 AEDT (19-26 inclusive), matching earlier 3-day pulls.",
+    "max_charge_usd_per_run": 2.5,
+    "jones_road_max_charge_usd": 0.5,
+    "supersedes": "longest_running / select_longest.py (2026-11-10) and the impressions_desc + limit 40 + 3-day start window used in mid-November routine pulls"
+  }
+}
